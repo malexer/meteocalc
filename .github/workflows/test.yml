@@ -1,0 +1,30 @@
+name: Test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13", "3.14", "3.15"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Build distributions
+        run: |
+          python -m pip install build coverage
+          python -m build
+      - name: Test installed wheel
+        run: |
+          ls dist/*-py3-none-any.whl
+          python -m pip install dist/*.whl
+          mkdir "$RUNNER_TEMP/meteocalc-wheel-test"
+          cp -r tests "$RUNNER_TEMP/meteocalc-wheel-test/tests"
+          cd "$RUNNER_TEMP/meteocalc-wheel-test"
+          python -m coverage run --branch --source=meteocalc -m unittest discover -v
+          python -m coverage report --show-missing --precision=2 --fail-under=100

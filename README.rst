@@ -1,8 +1,17 @@
 meteocalc
 =========
 
-.. image:: https://travis-ci.org/malexer/meteocalc.svg?branch=master
-    :target: https://travis-ci.org/malexer/meteocalc
+.. image:: https://github.com/malexer/meteocalc/actions/workflows/test.yml/badge.svg?branch=master
+    :target: https://github.com/malexer/meteocalc/actions/workflows/test.yml
+    :alt: Test workflow status
+
+.. image:: https://img.shields.io/badge/python-3.11%2B-blue
+    :target: https://www.python.org/downloads/
+    :alt: Python 3.11 and newer
+
+.. image:: https://img.shields.io/badge/license-MIT-green
+    :target: https://github.com/malexer/meteocalc/blob/master/LICENSE
+    :alt: MIT license
 
 Several functions for calculation of meteorological variables.
 
@@ -28,21 +37,46 @@ operations.
 Requirements
 ------------
 
-* Python 2.7 or 3.2+
+* Python 3.11+ for the development branch
 
 
 Install
 -------
 
+Install the published release from PyPI:
+
 .. code-block:: shell
 
     $ pip install meteocalc
+
+The existing PyPI 1.1.0 release has a Python 2-only wheel; Python 3
+installations of that release use its source distribution.
+
+To install the latest code from GitHub (requires Git):
+
+.. code-block:: shell
+
+    $ pip install 'git+https://github.com/malexer/meteocalc.git@master'
+
+The development branch can also build a Python 3 wheel with
+``python -m build`` (after installing ``build``).
+
+Tests
+-----
+
+Run the test suite with branch coverage (after installing ``coverage``):
+
+.. code-block:: shell
+
+    python -m coverage run --branch --source=meteocalc -m unittest discover
+    python -m coverage report --show-missing --precision=2 --fail-under=100
 
 
 Usage
 -----
 
-..note:
+.. note::
+
     Any input Temperature value can be provided in different units:
     ``Temp(20, 'c')  # c - celsius, f - fahrenheit, k - kelvin``
 

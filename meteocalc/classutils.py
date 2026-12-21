@@ -1,10 +1,5 @@
-import sys
-
 from functools import wraps
 import operator
-
-
-PYTHON2 = sys.version_info.major == 2
 
 
 class FloatCompatible(type):
@@ -21,10 +16,6 @@ class FloatCompatible(type):
     math_rmethods = ['__radd__', '__rsub__', '__rmul__', '__rtruediv__']
 
     def __new__(cls, name, bases, namespace):
-        if PYTHON2:
-            cls.math_methods.append('__div__')
-            cls.math_rmethods.append('__rdiv__')
-
         for method in cls.math_methods:
             namespace[method] = cls.math_method(method)
 

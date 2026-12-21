@@ -8,7 +8,6 @@ F = 'f'  # Fahrenheit
 K = 'k'  # Kelvin
 
 
-# support metaclass both in Python 2 and 3
 AbstractTemp = FloatCompatible('AbstractTemp', (object, ), {})
 
 

@@ -110,6 +110,11 @@ class TempTest(unittest.TestCase):
         self.assertEqual(round(t2.k, 2), 267.59)
         self.assertIsInstance(t2, Temp)
 
+    def test_string_representations(self):
+        temp = Temp(-22, unit='f')
+        self.assertEqual(str(temp), '-22.0')
+        self.assertEqual(repr(temp), 'Temp(-22.0, unit="F")')
+
     def test_unsupported_units(self):
         self.assertRaises(ValueError, Temp, 20, 'd')
 

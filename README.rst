@@ -15,6 +15,11 @@ meteocalc
 
 Several functions for calculation of meteorological variables.
 
+This repository is a separately maintained fork of `malexer/meteocalc
+<https://github.com/malexer/meteocalc>`_, originally created by Oleksii
+(Alex) Markov. The upstream project appears unmaintained; this fork contains
+ongoing Python packaging and compatibility updates.
+
 Calculations were implemented based on publicly available formulas.
 
 Implemented calculations:
@@ -43,7 +48,9 @@ Requirements
 Install
 -------
 
-Install the published release from PyPI:
+The ``meteocalc`` release on PyPI belongs to the upstream project, not this
+fork. No release of this fork has been published to PyPI. To install the
+upstream release:
 
 .. code-block:: shell
 
@@ -52,8 +59,7 @@ Install the published release from PyPI:
 The existing PyPI 1.1.0 release has a Python 2-only wheel; Python 3
 installations of that release use its source distribution.
 
-To install the development branch from GitHub, once the branch has been
-pushed (requires Git):
+To install this fork's development branch from GitHub (requires Git):
 
 .. code-block:: shell
 

@@ -1,6 +1,18 @@
 meteocalc
 =========
 
+.. image:: https://github.com/barcar/meteocalc/actions/workflows/test.yml/badge.svg?branch=master
+    :target: https://github.com/barcar/meteocalc/actions/workflows/test.yml
+    :alt: Test workflow status
+
+.. image:: https://img.shields.io/badge/python-3.11%2B-blue
+    :target: https://www.python.org/downloads/
+    :alt: Python 3.11 and newer
+
+.. image:: https://img.shields.io/badge/license-MIT-green
+    :target: https://github.com/barcar/meteocalc/blob/master/LICENSE
+    :alt: MIT license
+
 Several functions for calculation of meteorological variables.
 
 Calculations were implemented based on publicly available formulas.

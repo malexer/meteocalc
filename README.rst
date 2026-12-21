@@ -1,8 +1,8 @@
 meteocalc
 =========
 
-.. image:: https://github.com/barcar/meteocalc/actions/workflows/test.yml/badge.svg?branch=master
-    :target: https://github.com/barcar/meteocalc/actions/workflows/test.yml
+.. image:: https://github.com/malexer/meteocalc/actions/workflows/test.yml/badge.svg?branch=master
+    :target: https://github.com/malexer/meteocalc/actions/workflows/test.yml
     :alt: Test workflow status
 
 .. image:: https://img.shields.io/badge/python-3.11%2B-blue
@@ -10,15 +10,10 @@ meteocalc
     :alt: Python 3.11 and newer
 
 .. image:: https://img.shields.io/badge/license-MIT-green
-    :target: https://github.com/barcar/meteocalc/blob/master/LICENSE
+    :target: https://github.com/malexer/meteocalc/blob/master/LICENSE
     :alt: MIT license
 
 Several functions for calculation of meteorological variables.
-
-This repository is a separately maintained fork of `malexer/meteocalc
-<https://github.com/malexer/meteocalc>`_, originally created by Oleksii
-(Alex) Markov. The upstream project appears unmaintained; this fork contains
-ongoing Python packaging and compatibility updates.
 
 Calculations were implemented based on publicly available formulas.
 
@@ -48,9 +43,7 @@ Requirements
 Install
 -------
 
-The ``meteocalc`` release on PyPI belongs to the upstream project, not this
-fork. No release of this fork has been published to PyPI. To install the
-upstream release:
+Install the published release from PyPI:
 
 .. code-block:: shell
 
@@ -59,11 +52,11 @@ upstream release:
 The existing PyPI 1.1.0 release has a Python 2-only wheel; Python 3
 installations of that release use its source distribution.
 
-To install this fork's development branch from GitHub (requires Git):
+To install the latest code from GitHub (requires Git):
 
 .. code-block:: shell
 
-    $ pip install 'git+https://github.com/barcar/meteocalc.git@modernize-python-packaging'
+    $ pip install 'git+https://github.com/malexer/meteocalc.git@master'
 
 The development branch can also build a Python 3 wheel with
 ``python -m build`` (after installing ``build``).
